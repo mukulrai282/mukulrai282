@@ -11,13 +11,13 @@
   <a href="mailto:work@mukulrai.com"><img src="https://img.shields.io/badge/Email-141414?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-### Hi, I'm Mukul 👋
+### Hi, I'm Mukul
 
 I design products, then I build them. Right now I'm a **Product Designer at Basik Marketing**, after years of designing for gaming, esports, sports and Web3.
 
-- 🎮 I like the playful side: games, rewards, motion and anything that moves when you touch it
-- 🛠️ I prototype in real code, so an idea can be clicked before anyone argues about it
-- 🏍️ Away from the desk: mountain roads, snow days, coffee and one very fluffy cat
+- I like the playful side: games, rewards, motion and anything that moves when you touch it
+- I prototype in real code, so an idea can be clicked before anyone argues about it
+- Away from the desk: mountain roads, snow days, coffee and one very fluffy cat
 
 ### Selected work
 
