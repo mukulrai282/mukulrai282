@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://mukulrai.com"><img src="https://img.shields.io/badge/Portfolio-141414?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.behance.net/mukulrai1"><img src="https://img.shields.io/badge/Behance-141414?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="https://www.linkedin.com/in/mukul-rai/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mukulrai282/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.figma.com/@memukul"><img src="https://img.shields.io/badge/Figma-141414?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"></a>
   <a href="mailto:work@mukulrai.com"><img src="https://img.shields.io/badge/Email-141414?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
