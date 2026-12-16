@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://mukulrai.com"><img src="https://img.shields.io/badge/Portfolio-141414?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://mukulrai.com/resume.pdf"><img src="https://img.shields.io/badge/Resume-141414?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
   <a href="https://www.behance.net/mukulrai1"><img src="https://img.shields.io/badge/Behance-141414?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
   <a href="https://www.linkedin.com/in/mukulrai282/"><img src="https://img.shields.io/badge/LinkedIn-141414?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.figma.com/@memukul"><img src="https://img.shields.io/badge/Figma-141414?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"></a>
