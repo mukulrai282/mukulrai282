@@ -1,3 +1,4 @@
+"""Redraw assets/grid-light.svg and grid-dark.svg from the public contribution calendar."""
 import re, urllib.request
 html=urllib.request.urlopen(urllib.request.Request('https://github.com/users/mukulrai282/contributions',headers={'User-Agent':'profile-grid','X-Requested-With':'XMLHttpRequest'})).read().decode()
 cells={}
