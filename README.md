@@ -44,6 +44,13 @@ I design products, then I build them. Right now I'm a **Product Designer at Basi
   <img src="https://img.shields.io/badge/Vercel-141414?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
+### The grid
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg">
+  <img src="assets/grid-light.svg" alt="My last year of GitHub contributions, with a snake moving across it" width="100%">
+</picture>
+
 ---
 
 <p align="center">Got a product that needs a designer who can also ship it? <a href="mailto:work@mukulrai.com">work@mukulrai.com</a></p>
