@@ -1,0 +1,18 @@
+name: Update contribution grid
+on:
+  schedule:
+    - cron: "30 0 * * *"   # every day, 6:00 AM IST
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  grid:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/snake.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/grid-light.svg assets/grid-dark.svg
+          git diff --cached --quiet || (git commit -m "Update contribution grid" && git push)
